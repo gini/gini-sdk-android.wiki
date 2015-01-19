@@ -5,4 +5,3 @@ An SDK for integrating Gini technology into other apps. With this SDK you will b
 from various types of documents.
 
 Copyright (c) 2015, [Gini GmbH](https://www.gini.net/)
-
