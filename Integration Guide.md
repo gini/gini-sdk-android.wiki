@@ -96,4 +96,4 @@ Gini gini = new SdkBuilder(getContext(), "gini-client-id", "GiniClientSecret", "
 DocumentTaskManager documentManager = gini.getDocumentTaskManager();
 ```
 
-Congratulations, you successfully integrated the Gini SDK. [[Read on to find out how to do common tasks with the Gini SDK.|CommonTasks]]
+Congratulations, you successfully integrated the Gini SDK. [[Read on to find out how to do common tasks with the Gini SDK.|Common\ Tasks]]
