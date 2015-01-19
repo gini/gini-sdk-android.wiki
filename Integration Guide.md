@@ -1,5 +1,3 @@
-# Integration
-
 The Gini SDK is distributed via a JAR file that you can [download from the Gini website](https://www.gini.net/partner/downloads/).
 In the future, we may upload the Gini SDK on Maven Central for a more convenient integration.
 
@@ -96,4 +94,4 @@ Gini gini = new SdkBuilder(getContext(), "gini-client-id", "GiniClientSecret", "
 DocumentTaskManager documentManager = gini.getDocumentTaskManager();
 ```
 
-Congratulations, you successfully integrated the Gini SDK. [[Read on to find out how to do common tasks with the Gini SDK.|Common\ Tasks]]
+Congratulations, you successfully integrated the Gini SDK. [[Read on to find out how to do common tasks with the Gini SDK.|Common Tasks]]

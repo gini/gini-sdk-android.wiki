@@ -1,5 +1,3 @@
-# Common Tasks
-
 ## Working with Tasks
 
 The Gini Android SDK makes heavy use of the concept of tasks. Tasks are convenient when you want to
