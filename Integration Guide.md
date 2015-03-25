@@ -78,7 +78,7 @@ user accounts are created on the fly and the user account is unknown to your app
 
 The following example describes how to use the Gini API in your application with such anonymous user accounts. To use
 the Gini API, you must create an instance of the `Gini` class. The `Gini` instance is configured and created with the
-help of the `SdkBuilder` class. In this example, the anonymous users are created with the email domain "@example.com".
+help of the `SdkBuilder` class. In this example, the anonymous users are created with the email domain "example.com".
 An example of a username created with this configuration would be `550e8400-e29b-11d4-a716-446655440000@example.com`
 
 ```
@@ -89,7 +89,7 @@ import net.gini.android.DocumentTaskManager;
 
 // The Gini instance is a façade to all available managers of the Gini SDK. Configure and create the SDK with
 // the SdkBuilder.
-Gini gini = new SdkBuilder(getContext(), "gini-client-id", "GiniClientSecret", "@example.com").build();
+Gini gini = new SdkBuilder(getContext(), "gini-client-id", "GiniClientSecret", "example.com").build();
 // The DocumentTaskManager provides the high-level API to work with documents.
 DocumentTaskManager documentManager = gini.getDocumentTaskManager();
 ```
